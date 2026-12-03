@@ -8,8 +8,8 @@ Testing was performed by the project owner in Chrome on an Android phone using t
 | Weak/common password: `password123` | Score 33/100; label “Very weak”; lowercase and number checks passed; common-password warning displayed | Passed |
 | Strong mixed-character sample | Score 100/100; label “Strong”; all six checklist items passed | Passed |
 | Password generator | At length 18, all four character groups were selected and a generated password appeared in the output field | Passed |
-| Screenshot capture on Android | Device displayed “Unable to capture screenshot due to app restrictions”; test results were still visible in the shared screen image | Capture restricted |
-| Clipboard copy behavior | Awaiting user confirmation | Pending |
+| Clipboard copy | After tapping Copy, Android displayed “Copied” and the page displayed “Copied to clipboard. Remember to save it securely.” | Passed |
+| Screenshot capture on Android | Device displayed “Unable to capture screenshot due to app restrictions”; test results were still visible in shared screen images | Capture restricted |
 | Automated tests | Not implemented | Pending |
 
 ## Test notes
@@ -17,10 +17,9 @@ Testing was performed by the project owner in Chrome on an Android phone using t
 - The score is an educational heuristic, not a formal entropy measurement or a guarantee against compromise.
 - The strong-password test returned 100/100 with all six criteria marked as satisfied.
 - The generator test visibly produced a password at the selected length of 18, with uppercase, lowercase, numbers, and symbols enabled.
-- The generated sample was visible in a shared image; do not use that sample for any real account. Generate a fresh password for any actual use.
+- Clipboard copy was confirmed by both the Android “Copied” toast and the application's success message.
 - The Android screenshot restriction was not bypassed.
 
 ## Remaining checks
-1. Verify clipboard copy behavior.
-2. Optionally verify generator validation with all character groups disabled.
-3. Add automated tests if time permits.
+1. Optionally verify generator validation with all character groups disabled.
+2. Add automated tests if time permits.
