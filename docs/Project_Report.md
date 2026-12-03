@@ -2,9 +2,9 @@
 
 **Lenovo Bharat Cares — Cybersecurity Capstone Project**  
 **Project type:** Browser-based cybersecurity awareness application  
-**Student:** [Your Full Name]  
-**Institution:** [Your College Name]  
-**Date:** [Submission Date]
+**Student:** K. Santhosh  
+**Institution:** AMC ENGINEERING COLLEGE  
+**Date:** 4 December 2026
 
 ## 1. Selected Problem Statement and Reason for Selection
 
