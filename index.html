@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A privacy-first password strength checker and secure password generator.">
+  <title>PassGuard | Password Security Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="PassGuard home"><span class="brand-mark">P</span><span>Pass<span class="brand-accent">Guard</span></span></a>
+    <span class="privacy-pill"><span class="status-dot"></span> Private by design</span>
+  </header>
+  <main id="top" class="container">
+    <section class="hero">
+      <p class="eyebrow">CYBERSECURITY CAPSTONE PROJECT</p>
+      <h1>Build better <span>password habits.</span></h1>
+      <p class="hero-copy">Check password strength, understand what makes it safer, and generate a strong password — right here in your browser.</p>
+    </section>
+    <section class="workspace" aria-label="Password security tools">
+      <article class="panel checker-panel">
+        <div class="panel-heading"><div><p class="eyebrow">01 / ANALYSE</p><h2>Password strength checker</h2></div><span class="heading-icon" aria-hidden="true">⌁</span></div>
+        <label for="passwordInput" class="field-label">Enter a password to check</label>
+        <div class="password-field"><input id="passwordInput" type="password" autocomplete="off" spellcheck="false" placeholder="Type a sample password"><button id="togglePassword" class="icon-button" type="button" aria-label="Show password">Show</button></div>
+        <p class="privacy-note"><span aria-hidden="true">🔒</span> Your password is analysed locally and is never uploaded or saved.</p>
+        <div class="strength-row"><span id="strengthLabel">Not analysed</span><span id="scoreLabel" class="score-label">—</span></div>
+        <div class="meter" role="progressbar" aria-label="Password strength" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="strengthMeter"><span id="strengthBar"></span></div>
+        <div class="checks-title">Security checklist</div>
+        <ul id="checkList" class="check-list">
+          <li data-check="length"><span class="check-symbol">○</span> At least 12 characters</li>
+          <li data-check="upper"><span class="check-symbol">○</span> Includes an uppercase letter</li>
+          <li data-check="lower"><span class="check-symbol">○</span> Includes a lowercase letter</li>
+          <li data-check="number"><span class="check-symbol">○</span> Includes a number</li>
+          <li data-check="symbol"><span class="check-symbol">○</span> Includes a special character</li>
+          <li data-check="variety"><span class="check-symbol">○</span> Avoids repeated or obvious sequences</li>
+        </ul>
+        <div id="feedback" class="feedback" aria-live="polite">Enter a password to see tailored recommendations.</div>
+      </article>
+      <article class="panel generator-panel">
+        <div class="panel-heading"><div><p class="eyebrow">02 / CREATE</p><h2>Secure password generator</h2></div><span class="heading-icon" aria-hidden="true">✳</span></div>
+        <p class="generator-copy">Create a random password using your browser's cryptographically secure random-number generator.</p>
+        <div class="length-heading"><label for="lengthRange" class="field-label">Password length</label><output id="lengthValue" for="lengthRange">18</output></div>
+        <input id="lengthRange" class="range" type="range" min="12" max="32" value="18">
+        <div class="options">
+          <label><input type="checkbox" id="includeUpper" checked> Uppercase (A–Z)</label>
+          <label><input type="checkbox" id="includeLower" checked> Lowercase (a–z)</label>
+          <label><input type="checkbox" id="includeNumbers" checked> Numbers (0–9)</label>
+          <label><input type="checkbox" id="includeSymbols" checked> Symbols (!@#…)</label>
+        </div>
+        <button id="generateButton" class="primary-button" type="button">✧ Generate strong password</button>
+        <div class="generated-wrap"><label for="generatedPassword" class="field-label">Your generated password</label><div class="generated-field"><input id="generatedPassword" type="text" readonly placeholder="Your password appears here"><button id="copyButton" class="icon-button" type="button">Copy</button></div><p id="copyStatus" class="copy-status" aria-live="polite">Generated passwords are not stored by this page.</p></div>
+        <div class="tip-box"><strong>Good practice</strong><p>Use a unique password for every account and store it in a reputable password manager. Enable multi-factor authentication where available.</p></div>
+      </article>
+    </section>
+    <section class="bottom-note"><div class="shield">✓</div><div><h3>Privacy-first by design</h3><p>This educational tool does not transmit passwords, use analytics, or save passwords in browser storage. Strength scores are heuristic guidance, not a guarantee against compromise.</p></div></section>
+    <footer>PASSGUARD <span>·</span> Lenovo Bharat Cares Cybersecurity Capstone Project</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
